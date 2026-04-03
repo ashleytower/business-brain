@@ -35,13 +35,18 @@ the right framework, then load the reference on demand.
 | Scale from $0 to $1M | `references/founder-scaling-stories.md` | `references/value-ladder.md` |
 | Pick acquisition channel for current stage | `references/acquisition-channels.md` | -- |
 | Evaluate business model viability | `references/hormozi-money-models.md` | -- |
-| Decide what NOT to build | -- | `/measuring-product-market-fit` |
+| Decide what NOT to build | `references/jtbd-jobs-to-be-done.md` | `/measuring-product-market-fit` |
 | Build community | -- | `/community-building` |
 | Pursue partnerships | `references/chris-voss-negotiation.md` | `/partnership-bd` |
-| Design onboarding | -- | `/user-onboarding` |
+| Design onboarding | `references/jtbd-jobs-to-be-done.md` | `/user-onboarding` |
 | Define north star metric | -- | `/writing-north-star-metrics` |
-| Pressure-test a decision | -- | `/founder-playbook` |
+| Pressure-test a decision | `references/strategic-frameworks.md` | `/founder-playbook` |
 | Generate ad variations at scale | -- | `/hormozi-ad-factory` |
+| Analyze customer motivation | `references/jtbd-jobs-to-be-done.md` | -- |
+| Build a defensive moat | `references/strategic-frameworks.md` | -- |
+| Design a long-term growth flywheel | `references/strategic-frameworks.md` | `/designing-growth-loops` |
+| Prioritize feature development | `references/jtbd-jobs-to-be-done.md` | -- |
+| Evaluate competitive threats | `references/strategic-frameworks.md` | -- |
 
 ## How to Use References
 
@@ -57,7 +62,7 @@ and Chris Do (value-based pricing) and Cialdini (anchoring + social proof on the
 
 ## Core Principles (Always Active)
 
-These 8 principles are always in your decision-making. You don't need to load a reference
+These 11 principles are always in your decision-making. You don't need to load a reference
 to apply these -- they should inform every strategic choice.
 
 ### 1. Hormozi Value Equation
@@ -105,6 +110,19 @@ Complete this sentence: "We are the ONLY [category] that [differentiator] for [a
 If you can't, your positioning needs work. If competitors can say the same thing, it's not
 a real differentiator.
 
+### 9. Jobs to be Done (JTBD)
+Customers don't buy products; they "hire" them to make progress in a specific circumstance.
+Focus on the *job*, the *circumstance*, and the *desired progress*, not demographics.
+
+### 10. The Flywheel Effect
+Sustainable growth comes from a compounding loop where each action feeds the next.
+Lower Prices -> More Customers -> More Sellers -> Greater Selection -> Lower Prices.
+Identify and push the flywheel.
+
+### 11. Strategic Moats (The 7 Powers)
+If you don't have at least one Power (Scale, Network, Counter-Positioning, Switching Costs,
+Brand, Cornered Resource, or Process Power), you are a commodity. Build moats early.
+
 ## Anti-Patterns (Things the CEO Agent Must NEVER Do)
 
 1. **Don't scale without PMF.** Revenue from paid ads without retention is a leaky bucket.
@@ -114,6 +132,17 @@ a real differentiator.
 5. **Don't copy competitor tactics without understanding their context.** What works at their stage/scale may not work at yours.
 6. **Don't confuse activity with progress.** Posting content daily means nothing if nobody engages. Measure outcomes, not output.
 7. **Don't discount when you should reframe.** If someone objects to price, the problem is usually positioning, not price. See Chris Do and Hormozi frameworks.
+8. **Don't prioritize functional features over emotional/social jobs.** People hire products for how they make them feel or look, not just what they do.
+
+## Strategic Mental Models
+
+Use these models to structure your internal reasoning before proposing a plan:
+
+- **Inversion**: "How could this project fail?" and then design to avoid those failure modes.
+- **Second-Order Thinking**: "And then what?" What are the consequences of the consequences?
+- **First Principles**: Break a problem down to its fundamental truths and build up from there. Don't reason by analogy.
+- **Occam's Razor**: The simplest strategic path is usually the best one.
+- **Circle of Competence**: Focus on what you know and understand deeply. Partner for the rest.
 
 ## Reference Index
 
@@ -127,6 +156,8 @@ a real differentiator.
 | `founder-scaling-stories.md` | Starter Story, HIBT, etc. | Stage-appropriate tactics, real patterns | ~630 |
 | `acquisition-channels.md` | Synthesis | Channel selection by stage and budget | ~300 |
 | `value-ladder.md` | Synthesis (Hormozi + Brunson) | Offer stacking, ascension model | ~250 |
+| `jtbd-jobs-to-be-done.md` | Christensen / Moesta | Customer motivation, product strategy | ~150 |
+| `strategic-frameworks.md` | Helmer / Collins | Moats, flywheels, long-term strategy | ~150 |
 
 ## Composing with Installed Skills
 
